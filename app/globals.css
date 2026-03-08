@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f6f7fb;
+  color: #111827;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+code {
+  background: #eef2ff;
+  padding: 2px 6px;
+  border-radius: 8px;
+}
+
+@media (max-width: 900px) {
+  .responsive-two-col,
+  .responsive-hero,
+  .responsive-cart,
+  .responsive-checkout,
+  .responsive-product,
+  .responsive-filters {
+    grid-template-columns: 1fr !important;
+  }
+}
